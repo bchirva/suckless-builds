@@ -1,0 +1,18 @@
+[submodule "dwm"]
+	path = dwm
+	url = https://github.com/bchirva/dwm.git
+[submodule "dwmblocks-async"]
+	path = dwmblocks-async
+	url = https://github.com/bchirva/dwmblocks-async.git
+[submodule "st"]
+	path = st
+	url = https://github.com/bchirva/st.git
+[submodule "dmenu"]
+	path = dmenu
+	url = https://github.com/bchirva/dmenu.git
+[submodule "nsxiv"]
+	path = nsxiv
+	url = https://github.com/bchirva/nsxiv.git
+[submodule "spt"]
+	path = spt
+	url = https://github.com/bchirva/spt.git
